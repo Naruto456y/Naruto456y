@@ -1,35 +1,43 @@
-### Привет! Меня зовут Юсуф 👋
+## Привет! Я Юсуф 👋
 
-Я начинающий Python-разработчик из Москвы. Мне 12 лет, и я уже создаю рабочие проекты!
+Python-разработчик из Москвы, мне 13 лет. Делаю ботов, голосовых ассистентов и инструменты, которые автоматизируют компьютер и умный дом. Свою библиотеку опубликовал на PyPI, а ещё программирую робота на Raspberry Pi.
 
-#### 🚀 Мои проекты
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?logo=telegram&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?logo=raspberrypi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-*   **🤖 Telegram-бот для магазина игрушек**
-    Полноценный бот с корзиной, админ-панелью, статистикой и системой заказов. Пользователи могут выбирать игрушки, добавлять их в корзину и оформлять доставку или самовывоз.
-    *   *Технологии:* Python, `python-telegram-bot`, JSON.
+### 🚀 Проекты
 
-*   **🔥 Игра "FireKill" на Pygame**
-    Динамичная 2D-игра-шутер с системой уровней, разными типами врагов (обычные, быстрые, танки, боссы), бонусами (магнит, щит, ускорение), магазином улучшений и 32 достижениями.
-    *   *Технологии:* Python, Pygame, ООП.
+| Проект | Что это | Стек |
+|---|---|---|
+| 🎤 [**kesha**](https://github.com/Naruto456y/kesha) | Голосовой ассистент: распознавание речи, управление ПК, Telegram-бот, навык Алисы, веб- и десктоп-интерфейс | Vosk, GigaAM, GigaChat, FastAPI |
+| 🧰 [**pycraft-tools**](https://github.com/Naruto456y/pycraft-tools) | Моя библиотека на [PyPI](https://pypi.org/project/pycraft-tools/): голос, нейросети, Яндекс ТВ и колонки, умный дом, робот, файлы | Python, asyncio, packaging |
+| 🛡️ [**guest-mode-pc**](https://github.com/Naruto456y/guest-mode-pc) | Защита ПК от гостей: окно пароля, блокировка программ, трансляция экрана и удалённое управление с телефона | FastAPI, WinAPI, 25 тестов |
+| 🎙️ [**jarvis-tts**](https://github.com/Naruto456y/jarvis-tts) | Клонирование голоса нейросетью XTTS-v2 с фоновым сервером и подбором настроек | PyTorch, Coqui TTS |
+| 🧸 [**telegram-shop-bot**](https://github.com/Naruto456y/telegram-shop-bot) | Бот магазина игрушек: каталог с фото, корзина, заказы, админ-панель | python-telegram-bot |
+| 🖥️ [**web_bot**](https://github.com/Naruto456y/web_bot) | Веб-панель управления ПК: команды, трансляция экрана, загрузка файлов | FastAPI, JS |
+| 🔥 [**FireKill**](https://github.com/Naruto456y/FireKill) | 2D-шутер: волны врагов, босс, магазин улучшений, 32 достижения | Pygame |
+| 📱 [**qr-generator**](https://github.com/Naruto456y/qr-generator) | Десктопный генератор QR-кодов с тёмной темой | PyQt5 |
+| 🕵️ [**cyber-quest**](https://github.com/Naruto456y/cyber-quest) | Текстовый квест про хакера: 10 этапов, сохранения | Python |
 
-*   **🎤 Голосовой помощник "Кеша"**
-    Десктопный голосовой ассистент с графическим интерфейсом. Умеет искать в интернете, открывать приложения, управлять музыкой, показывать погоду и расписание, а если не знает команду — обращается к нейросети.
-    *   *Технологии:* Python, `speech_recognition`, `gTTS`, Pygame, threading.
+### 🛠️ Чем пользуюсь
 
-#### 🛠️ Чем я пользуюсь
+- **Язык:** Python: ООП, декораторы, генераторы, async, сокеты, ctypes и WinAPI
+- **Веб и боты:** FastAPI, python-telegram-bot, HTML/CSS/JS
+- **ИИ и голос:** PyTorch, XTTS-v2, Vosk, GigaChat
+- **Интерфейсы и игры:** PyQt5, Tkinter, Pygame
+- **Железо:** Raspberry Pi 5, робот Yahboom Raspbot
+- **Инструменты:** Git, GitHub, VS Code, pytest, PyInstaller, Blender
 
-*   **Языки:** Python (основной), начинаю изучать JavaScript и HTML.
-*   **Инструменты:** VS Code, Git, GitHub.
+### 🌱 Сейчас изучаю
 
-#### 🌱 Сейчас я изучаю
+- Django: хочу переписать на нём магазин игрушек
+- Компьютерное зрение для робота
+- Тестирование и CI
 
-*   Веб-разработку (HTML, CSS, JavaScript), чтобы создавать сайты и веб-морды для своих ботов.
-*   Глубже разбираюсь с многопоточностью и асинхронностью в Python.
+### 📫 Связаться
 
-#### 📫 Как со мной связаться
-
-*   Telegram: @Yusuf_Guseinov
-*   GitHub: [Naruto456y](https://github.com/Naruto456y)
-
-#### ⚡ Немного обо мне
-Начал программировать в 11 лет и понял, что это то, чем хочу заниматься. Люблю придумывать и реализовывать интересные идеи. Сейчас активно учусь и планирую расти в IT.
+Telegram: [@Yusuf_Guseinov](https://t.me/Yusuf_Guseinov)
